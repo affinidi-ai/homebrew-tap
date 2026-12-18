@@ -12,11 +12,11 @@ cask "boris" do
   arch arm: "aarch64", intel: "x86_64"
   os macos: "apple-darwin", linux: "unknown-linux-musl"
 
-  version "0.1.39"
-  sha256 arm:          "a517f33de832f6473ed994b59824ebc0e0626207bc6ac9a345de2d3d01302211",
-         intel:        "f4924078a1f4c8ac9f6199fd186d3022dd08b1e6110aa7beb8ef20b8bb9c7e2b",
-         arm64_linux:  "ab23b3edbfa42a485c54b34e659e7a74b5cc9284c337e480f7431e745f05f4b7",
-         x86_64_linux: "db712ec74dc183ebdfefd62987e6e63a84563aefc9a57721de043b9ca1587bbf"
+  version "0.1.43"
+  sha256 arm:          "8d5473959dbc3b9170579be39eb6af110b8fbbb10499775dd02dc4fe481eda29",
+         intel:        "a0f454e64245f18797fcb79441d5146baffce4e648df6872c0d619e702e93bb7",
+         arm64_linux:  "f494dc520a28db39d11017bbe77b81bf16e47b4de09b19eb8671763e71867762",
+         x86_64_linux: "18801a837a83e1fb582561a5547663d25745ef9204bf8ab30a605ca4549ffe9c"
 
   # Inside on_macos: a top-level macOS requirement would make the cask
   # macOS only. Homebrew's stanza order puts on_* blocks here, before url.
